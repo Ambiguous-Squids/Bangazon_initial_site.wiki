@@ -5,7 +5,7 @@
 * ERD Development
 * Django view templates
 * Django DB Models
-* Migrations
+* [Migrations](https://github.com/Ambiguous-Squids/Bangazon_initial_site/wiki/Django-Migrations)
 * Authentication
 
 ## Requirements
