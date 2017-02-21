@@ -4,7 +4,7 @@
 
 * ERD Development
 * [Django view templates] (https://github.com/Ambiguous-Squids/Bangazon_initial_site/wiki/Templates)
-* Django DB Models
+* [Django DB Models] (https://github.com/Ambiguous-Squids/Bangazon_initial_site/wiki/Django-Models)
 * [Migrations](https://github.com/Ambiguous-Squids/Bangazon_initial_site/wiki/Django-Migrations)
 * Authentication
 
