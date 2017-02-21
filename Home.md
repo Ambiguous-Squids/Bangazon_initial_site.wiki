@@ -3,7 +3,7 @@
 ## Learning Objectives
 
 * ERD Development
-* Django view templates
+* [Django view templates] (https://github.com/Ambiguous-Squids/Bangazon_initial_site/wiki/Templates)
 * Django DB Models
 * [Migrations](https://github.com/Ambiguous-Squids/Bangazon_initial_site/wiki/Django-Migrations)
 * Authentication
