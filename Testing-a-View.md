@@ -30,13 +30,13 @@ Next we need to import the test client class (later in tests.py we will use the 
 
 With that ready, we can ask the client to do some work for us:
 
-`>>> # get a response from '/'`
+Get a response from '/':
 
 
 `>>> response = client.get('/')`
 
 
-`>>> # we should expect a 404 from that address`
+We should expect a 404 from that address:
 
 
 `>>> response.status_code`
@@ -45,10 +45,7 @@ With that ready, we can ask the client to do some work for us:
 404
 
 
-`>>> # on the other hand we should expect to find something at '/polls/'`
-
-
-`>>> # we'll use 'reverse()' rather than a hardcoded URL`
+On the other hand we should expect to find something at '/polls/'. We'll use 'reverse()' rather than a hardcoded URL
 
 
 `>>> from django.urls import reverse`
@@ -66,19 +63,10 @@ With that ready, we can ask the client to do some work for us:
 `>>> response.content`
 
 
-`b'\n    <ul>\n    \n        <li><a href="/polls/1/">What&#39;s up?</a></li>\n    \n    </ul>\n\n'`
-
-
-`>>> # If the following doesn't work, you probably omitted the call to`
-
-
-`>>> # setup_test_environment() described above`
+If the following doesn't work, you probably omitted the call to setup_test_environment() 
 
 
 `>>> response.context['latest_question_list']`
-
-
-`<QuerySet [<Question: What's up?>]>`
 
 
 ## EXAMPLE:
