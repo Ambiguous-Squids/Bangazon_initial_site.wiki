@@ -1,4 +1,4 @@
-# Models¶
+# Models
 
 * A model is the single, definitive source of information about your data. 
 * It contains the essential fields and behaviors of the data you’re storing. 
@@ -10,7 +10,7 @@
 * Each attribute of the model represents a database field.
 * With all of this, Django gives you an automatically-generated database-access API.
 
-## Basic example¶
+## Basic example
 
 This example model defines a Person, which has a first_name and last_name:
 
@@ -32,7 +32,7 @@ CREATE TABLE myapp_person (
 );
 ```
 
-## Using models¶
+## Using models
 
 * Once you have defined your models, you need to tell Django you’re going to use those models. 
 * Do this by editing your settings file and changing the INSTALLED_APPS setting to add the name of the module that contains your models.py.
@@ -46,7 +46,7 @@ INSTALLED_APPS = [
 ```
 * When you add new apps to INSTALLED_APPS, be sure to run manage.py migrate, optionally making migrations for them first with manage.py makemigrations.
 
-## Fields¶
+## Fields
 
 * The most important part of a model – and the only required part of a model – is the list of database fields it defines. 
 * Fields are specified by class attributes. 
